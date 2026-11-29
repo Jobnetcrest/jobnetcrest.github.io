@@ -1,9 +1,31 @@
 ---
 layout: default
 title: Rob Williams Coaching
+background_image: /images/itdepends.jpeg
 ---
 
 <style>
+   /* 1. Hide the faint default background layer on this page */
+  .position-fixed.z-n1 {
+    display: none !important;
+  }
+
+  /* 2. Apply the background directly to body with adjustable white fade (0.4 = 40% white tint) */
+  body {
+    background-image: linear-gradient(rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.4)), 
+                      url('{{ page.background_image | relative_url }}') !important;
+    background-size: cover !important;
+    background-position: center !important;
+    background-repeat: no-repeat !important;
+    background-attachment: fixed !important;
+  }
+
+  /* 3. Remove any white overlay from main layout wrappers */
+  main {
+    background-color: transparent !important;
+  }
+
+  
   /* 2-Column Grid for the 6 Coaching Cards */
   .coach-grid {
     display: grid;
@@ -161,6 +183,8 @@ title: Rob Williams Coaching
   gap: 8px;
   text-align: left !important;
 }
+
+
 
 
 </style>

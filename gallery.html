@@ -117,8 +117,9 @@ background_image: ""
         <button class="filter-pill-top" data-filter="coaching">Coaching</button>
     </div>
 
-    <!-- Place directly under your filter bar -->
-<div class="video-banner" style="text-align: center; margin: 20px 0;">
+
+<!-- Place directly under your filter bar -->
+<div id="festival-video-banner" class="video-banner" style="display: none; text-align: center; margin: 20px 0;">
   <a href="https://www.youtube.com/playlist?list=PLZ1VpQkAt2cA" 
      target="_blank" 
      rel="noopener noreferrer"
@@ -173,6 +174,7 @@ background_image: ""
   document.addEventListener('DOMContentLoaded', function () {
     const buttons = document.querySelectorAll('.filter-pill-top');
     const items = document.querySelectorAll('.gallery-item');
+    const festivalBanner = document.getElementById('festival-video-banner');
 
     buttons.forEach(button => {
       button.addEventListener('click', function () {
@@ -181,6 +183,11 @@ background_image: ""
         this.classList.add('active');
 
         const filterValue = this.getAttribute('data-filter');
+
+        // Show YouTube playlist banner ONLY when Festivals is selected
+        if (festivalBanner) {
+          festivalBanner.style.display = (filterValue === 'festival') ? 'block' : 'none';
+        }
         
         // Execute grid display alterations
         items.forEach(item => {
@@ -196,3 +203,4 @@ background_image: ""
     });
   });
 </script>
+

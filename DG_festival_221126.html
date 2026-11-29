@@ -4,7 +4,39 @@ title: ""
 background_image: ""
 ---
 <!-- Font Awesome CDN Injection - FIXED -->
+<style>
+.success-stamp {
+  position: absolute;
+  top: 100px; /* Adjust this number (e.g., 60px to 150px) to move it higher or lower */
+  left: 50%;
+  transform: translateX(-50%) rotate(-10deg); /* Centers horizontally and tilts without cutting off the top */
+  
+  /* Gold border and text */
+  color: #facc15;
+  border: 6px solid #facc15;
+  border-radius: 16px;
+  background-color: rgba(11, 31, 68, 0.9);
+  
+  /* Typography */
+  font-family: 'Arial Black', Impact, sans-serif;
+  font-size: clamp(1.5rem, 4vw, 3rem);
+  font-weight: 900;
+  line-height: 1.1;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  white-space: nowrap;
+  
+  /* Spacing and depth */
+  padding: 14px 32px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6), inset 0 0 12px rgba(250, 204, 21, 0.3);
+  z-index: 10;
+  pointer-events: none;
+}
 
+
+
+</style>
 
 
 <section id="festival-details" class="section py-4 py-md-5" style="background-color: #022349;">
@@ -22,6 +54,11 @@ background_image: ""
          style="background: linear-gradient(135deg, #021a37 0%, #063162 50%, #0b4584 100%); max-width: 1050px;">
       
       <div class="py-5 px-3 px-lg-4">
+
+        <div class="success-stamp">
+  EVENT COMPLETE!<br>
+  WHAT A SUCCESS!
+</div>
         
         <!-- ALIGNED TOP BANNER ROW: LOGOS SIDE-BY-SIDE WITH DATE PILL -->
         <div class="row align-items-center justify-content-between g-3 mb-5">
