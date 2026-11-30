@@ -1,15 +1,21 @@
 {
     "necessary": [
         {
+            "name": "_GRECAPTCHA",
+            "domain": "www.google.com",
+            "expiry": "Sat, 29 May 2027 07:07:14 GMT",
+            "description": "Auto-detected during deployment multi-page audit loop."
+        },
+        {
             "name": "VISITOR_PRIVACY_METADATA",
             "domain": ".youtube.com",
-            "expiry": "Sat, 22 May 2027 06:36:10 GMT",
+            "expiry": "Sat, 29 May 2027 07:07:13 GMT",
             "description": "YouTube compliance tracking state used to store user privacy choices regarding embedded video playback."
         },
         {
             "name": "__Secure-ROLLOUT_TOKEN",
             "domain": ".youtube.com",
-            "expiry": "Sat, 22 May 2027 06:36:07 GMT",
+            "expiry": "Sat, 29 May 2027 07:07:08 GMT",
             "description": "Secure tracking token deployed by YouTube to optimize infrastructure rollouts on embedded players."
         }
     ],
@@ -23,7 +29,7 @@
         {
             "name": "VISITOR_INFO1_LIVE",
             "domain": ".youtube.com",
-            "expiry": "Sat, 22 May 2027 06:36:10 GMT",
+            "expiry": "Sat, 29 May 2027 07:07:13 GMT",
             "description": "YouTube bandwidth metrics tracker used to measure stream quality across embedded frames."
         }
     ],
@@ -31,7 +37,7 @@
         {
             "name": "__Secure-YNID",
             "domain": ".youtube.com",
-            "expiry": "Sat, 22 May 2027 06:36:03 GMT",
+            "expiry": "Sat, 29 May 2027 07:07:04 GMT",
             "description": "Secure security and profile preference handler managed by embedded YouTube integrations."
         }
     ],
@@ -39,7 +45,7 @@
         {
             "name": "NID",
             "domain": ".google.com",
-            "expiry": "Tue, 25 May 2027 06:36:18 GMT",
+            "expiry": "Tue, 01 Jun 2027 07:07:21 GMT",
             "description": "Google user profiling cookie utilized to customize advertisement delivery across integrated web structures."
         }
     ]
